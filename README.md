@@ -22,7 +22,7 @@ Ao desenvolver, queria **focalizar meus esforços em um site responsivo**, que s
 
 # 📸 Demos
 <div style="display:flex;">
-  <img width=29.5% alt="Chatbot Preview" src="https://github.com/user-attachments/assets/27b48160-97f4-4add-8340-3cc9f2206913" />
+  <img width=28% alt="Chatbot Preview" src="https://github.com/user-attachments/assets/27b48160-97f4-4add-8340-3cc9f2206913" />
   <img width=70% alt="Navbar Preview" src="https://github.com/user-attachments/assets/74bcc9f6-4728-4f7b-b32f-3dd07c0b554a"/>
 </div>
 <div style="display:flex;">
